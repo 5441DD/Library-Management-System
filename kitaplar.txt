@@ -1,0 +1,4 @@
+Game_of_Thrones	George_R.R._Martin	101	480.000000	1996
+Dune	Frank_Herbert	101	50.000000	1965
+Tutunamayanlar	Oguz_Atay	102	140.000000	1999
+Devlet_i_Aliyye	Halil_Inalcik	103	220.000000	2009

@@ -1,0 +1,4 @@
+Bilim_Kurgu	101
+Edebiyat	102
+Tarih	103
+Kodlama	104
